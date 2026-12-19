@@ -1,0 +1,18 @@
+         -/oyddmdhs+:.                 pichi@gentoo
+     -odNMMMMMMMMNNmhy+-`              ------------
+   -yNMMMMMMMMMMMNNNmmdhy+-            OS: Gentoo Linux x86_64
+ omMMMMMMMMMMMMNmdmmmmddhhy/            Host: ASUS PRIME B550M-A/CSM
+ omMMMMMMMMMMMNhhyyyohmdddhhhdo`       Kernel: Linux 6.18.48-gentoo-dist-bin
+.ydMMMMMMMMMMdhs++so/smdddhhhhdm+`     Uptime: 1h 53m
+ oyhdmNMMMMMMMNdyooydmddddhhhhyhNd.    Packages: 957 (emerge)
+  :oyhhdNNMMMMMMMNNNmmdddhhhhhyymMh    Shell: bash 5.3.15
+    .:+sydNMMMMMNNNmmmdddhhhhhhmMmy    DE: KDE Plasma 6.6.6
+       /mMMMMMMNNNmmmdddhhhhhmMNhs:    WM: KWin (X11)
+    oNMMMMMMMNNNmmmddddhhdmMNhs+     WM Theme: Breeze
+  `sNMMMMMMMMNNNmmmdddddmNMmhs/.       Theme: Breeze Dark
+ /NMMMMMMMMNNNNmmmdddmNMNdso:`         Icons: breeze-dark
++MMMMMMMNNNNNmmmmdmNMNdso/-            Font: Noto Sans (10pt)
+yMMNNNNNNNmmmmmNNMmhs+/-`              Cursor: breeze (24px)
+ /hMMNNNNNNNNMNdhs++/-                 Terminal: Konsole 26.4.3
+/ohdmmddhys+++/:.                     Locale: es_ES.UTF-8
+  `-//////:--.
