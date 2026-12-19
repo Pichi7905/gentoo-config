@@ -28,7 +28,6 @@ This repository documents my journey with Gentoo Linux, including system configu
 - **CPU:** AMD Ryzen 7 5800X
 - **GPU:** NVIDIA GeForce RTX 4060 Ti 8GB
 - **RAM:** 32 GB DDR4 3200 MHz
-- **Operating System:** Windows 11 (Host)
 
 ## What I'm Working On
 
